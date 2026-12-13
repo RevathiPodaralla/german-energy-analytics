@@ -1,0 +1,7 @@
+# Always use the light theme so the white charts look the same for every visitor
+[theme]
+base = "light"
+primaryColor = "#257de0"
+
+[browser]
+gatherUsageStats = false

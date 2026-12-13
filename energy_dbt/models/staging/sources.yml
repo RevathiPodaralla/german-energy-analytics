@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: smard
+    description: Raw hourly exports from SMARD.de (Bundesnetzagentur), loaded by load_raw.py
+    schema: main
+    tables:
+      - name: raw_actual_generation
+      - name: raw_actual_consumption
+      - name: raw_day_ahead_prices

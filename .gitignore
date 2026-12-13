@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Database is rebuilt from data/raw with load_raw.py + dbt build
+data/*.duckdb
+data/*.duckdb.wal
+
+# dbt build output
+energy_dbt/target/
+energy_dbt/logs/
+energy_dbt/.user.yml
+
+# macOS
+.DS_Store

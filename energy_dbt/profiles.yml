@@ -1,0 +1,8 @@
+# Connection settings: dbt writes into the same DuckDB file as load_raw.py
+energy_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/energy.duckdb
+      threads: 1

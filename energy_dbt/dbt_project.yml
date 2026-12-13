@@ -1,0 +1,17 @@
+name: energy_dbt
+version: "1.0.0"
+config-version: 2
+profile: energy_dbt
+
+model-paths: ["models"]
+test-paths: ["tests"]
+
+models:
+  energy_dbt:
+    staging:
+      +materialized: view     # light, always reflects the raw tables
+    marts:
+      +materialized: table    # stored results, fast for the dashboard
+
+flags:
+  send_anonymous_usage_stats: false   # no tracking calls to dbt Labs
